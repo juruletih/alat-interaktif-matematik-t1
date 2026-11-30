@@ -217,7 +217,7 @@ const BUILTIN = {
 const LEVEL_NAMES = {R:'🟢 Rendah', S:'🟡 Sederhana', T:'🔴 Tinggi'};
 let currentLevelFilter = 'ALL';
 
-const SP_NAMES = {'1.2.2':'Nombor Nisbah','3.2.3':'Kadar & Perkadaran','4.1.3':'Ungkapan Algebra'};
+const SP_NAMES = {'1.2.2':'SP 1.2.2 Nombor Nisbah','3.2.3':'SP 3.2.3 Kadar & Perkadaran','4.1.3':'SP 4.1.3 Ungkapan Algebra'};
 let currentSP = '1.2.2';
 let currentQIndex = 0;
 let workRows = [];
@@ -239,7 +239,7 @@ function renderTabs(){
   Object.keys(SP_NAMES).forEach(sp=>{
     const d=document.createElement('div');
     d.className='tab'+(sp===currentSP?' active':'');
-    d.textContent=SP_NAMES[sp];
+    d.textContent=sp;
     d.onclick=()=>{ currentSP=sp; currentQIndex=-1; currentLevelFilter='ALL'; renderTabs(); renderLevelFilter(); renderQList(); hideQuestion(); };
     bar.appendChild(d);
   });
@@ -411,7 +411,6 @@ document.getElementById('exportBtn').onclick= async ()=>{
   a.href = URL.createObjectURL(new Blob([json], {type:'application/json'}));
   a.download = 'soalan-model-bar.json';
   document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
 };
 
 document.getElementById('importBtnLabel').onclick=()=> document.getElementById('importFile').click();

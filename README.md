@@ -13,7 +13,9 @@ Koleksi alat HTML satu fail untuk PdPc Matematik Tingkatan 1. Setiap alat berjal
 | [Pembinaan Kompas Dinamik](pembinaan-kompas-dinamik/) | Pembinaan geometri |
 | [Geometri Dinamik: Jenis Sudut & Garis Bersilang](geometri-jenis-sudut/) | Garis dan sudut |
 | [Geometri Dinamik: Garis Selari & Rentas Lintang](geometri-garis-selari/) | Garis dan sudut |
-| [Geometri Dinamik: Segi Tiga & Sisi Empat](geometri-segi-tiga-sisi-empat/) | Poligon |
-| [Peneroka Fungsi Linear y = mx + c](peneroka-fungsi-linear/) | Fungsi linear |
+| [Geometri Dinamik: Segi Tiga & Sisi Empat](geometri-segi-tiga-sisi-empat/) | Segi tiga dan sisi empat |
+| [Peneroka Fungsi Linear y = mx + c](peneroka-fungsi-linear/) | Pengayaan: garis lurus (bukan topik T1 KP2027) |
+
+Alat Tingkatan 1 diselaraskan dengan Dokumen Kurikulum Matematik Tingkatan 1 KP2027 (Terbitan 2026). Versi utama: https://juruletih.github.io/kp2027/t1/
 
 Dibina oleh JURULETIH. Bebas digunakan untuk tujuan pendidikan.
